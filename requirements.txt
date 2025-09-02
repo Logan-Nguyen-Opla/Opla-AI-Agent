@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+requests
+langchain
+langchain-core
+langchain-google-vertexai
+sqlalchemy
+pypdf
+faiss-cpu
+beautifulsoup4
+marked
